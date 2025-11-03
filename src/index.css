@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #e50914 !important;
+}
+
+.movie-card {
+  transition: transform 0.2s;
+  height: 100%;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.movie-poster {
+  height: 300px;
+  object-fit: cover;
+}
+
+.rating-stars {
+  color: #ffc107;
+}
+
+.review-card {
+  border-left: 4px solid #007bff;
+}
+
+.user-review {
+  border-left: 4px solid #28a745;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 80px 0;
+}
+
+.search-box {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
